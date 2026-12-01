@@ -10,6 +10,19 @@
 .brand-logo{width:44px;height:44px;object-fit:cover;border-radius:12px;display:block}
 .hero-art img{display:block;width:min(100%,440px);max-height:440px;object-fit:contain;border-radius:18px;box-shadow:0 24px 65px #0007}
 @media(max-width:760px){.hero{padding-bottom:24px}.hero-art{min-height:0;padding:12px 0 0}.hero-art img{width:100%;max-width:none;max-height:none;height:auto}}
+.support.support-layout{max-width:760px;margin:34px auto 80px;padding:34px 28px;display:block;text-align:center;background:linear-gradient(145deg,#0d2d57,#0a2145);border:1px solid #42e0d044;border-radius:22px;box-shadow:0 22px 60px #0003}
+.support-layout .support-icon{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 16px;border-radius:18px;background:#42e0d01a;font-size:30px;color:var(--aqua)}
+.support-layout .eyebrow{margin:0 0 8px}
+.support-layout h2{margin:0 0 12px;font-size:clamp(25px,4vw,34px);line-height:1.15;letter-spacing:-.03em}
+.support-layout .support-intro{max-width:570px;margin:0 auto 24px;color:var(--muted);font-size:15px}
+.pix-key-panel{max-width:430px;margin:0 auto 14px;padding:18px 20px;border:1px solid #42e0d04d;border-radius:15px;background:#061a35}
+.pix-key-panel span{display:block;color:var(--aqua);font-size:11px;font-weight:800;letter-spacing:.13em}
+.pix-key-panel strong{display:block;margin-top:6px;color:#fff;font-size:clamp(20px,4vw,25px);letter-spacing:.02em}
+.pix-copy-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 22px;border:0;border-radius:12px;background:var(--aqua);color:#062047;font:inherit;font-weight:800;cursor:pointer}
+.pix-copy-button:focus-visible{outline:3px solid white;outline-offset:3px}
+.support-layout .support-notice{max-width:580px;margin:20px auto 0;color:#9fb5d1;font-size:12px;line-height:1.65}
+.support-layout .support-thanks{margin:24px 0 0;color:var(--aqua);font-size:14px;font-weight:700}
+@media(max-width:760px){.support.support-layout{margin:24px 20px 60px;padding:28px 20px}}
 </style>
 </head>
 <body>
@@ -26,7 +39,46 @@
 </div></section>
 <section class="download section" id="download"><div><p class="eyebrow">Pronto para começar?</p><h2>Baixe o Dinheiro Fácil</h2><p>Arquivo APK para instalação em dispositivos Android. Versão disponibilizada: 4.1.1.</p></div><div class="download-card"><div class="download-icon">↓</div><div><b>Dinheiro Fácil 4.1.1</b><small>Aplicativo Android • APK</small></div><a class="btn primary" href="./DinheiroFacil.apk">↓ Baixar APK</a></div></section>
 <section class="install section" id="como-instalar"><div class="section-head"><p class="eyebrow">Instalação rápida</p><h2>Como instalar no Android</h2><p>O download é feito diretamente por esta página. Depois, siga os passos abaixo.</p></div><div class="steps"><article><small>PASSO 01</small><h3>Baixe o arquivo</h3><p>Toque em “Baixar aplicativo” e aguarde o download do APK terminar.</p></article><article><small>PASSO 02</small><h3>Abra o APK</h3><p>Localize o arquivo baixado e toque nele para iniciar a instalação.</p></article><article><small>PASSO 03</small><h3>Autorize, se necessário</h3><p>O Android poderá solicitar autorização para instalar apps dessa origem. Autorize somente se você iniciou este download e confia no arquivo.</p></article></div></section>
-<section class="support"><div class="support-icon">◇</div><div><h3>Quer apoiar o projeto?</h3><p>O aplicativo é gratuito. Se quiser contribuir voluntariamente, os dados para apoio via PIX estão disponíveis dentro do próprio aplicativo, na parte mais abaixo.</p></div></section>
+<section class="support support-layout" id="apoio" aria-labelledby="support-title">
+<div class="support-icon">♡</div>
+<p class="eyebrow">APOIO VOLUNTÁRIO</p>
+<h2 id="support-title">Ajude o Dinheiro Fácil a crescer!</h2>
+<p class="support-intro">O Dinheiro Fácil é gratuito. Se este aplicativo ajuda você a organizar melhor sua vida financeira, poderá apoiar o projeto com uma contribuição voluntária de qualquer valor.</p>
+<div class="pix-key-panel"><span>CHAVE PIX — CELULAR</span><strong>+55 53 99108-6944</strong></div>
+<button type="button" class="pix-copy-button" id="copy-pix">▢ <span id="copy-pix-label">Copiar chave Pix</span></button>
+<p class="support-notice">A contribuição é totalmente opcional. Todas as funcionalidades permanecem gratuitas, independentemente de qualquer contribuição. Antes de confirmar, confira no aplicativo do seu banco o nome do destinatário.</p>
+<p class="support-thanks">Obrigado por apoiar o desenvolvimento do Dinheiro Fácil!</p>
+</section>
 </main>
 <footer><p>© 2026 Dinheiro Fácil. Todos os direitos reservados.</p><small>Desenvolvido por Andrino Morales Botelho.</small></footer>
+<script>
+(() => {
+  const key = '+5553991086944';
+  const button = document.getElementById('copy-pix');
+  const label = document.getElementById('copy-pix-label');
+  if (!button || !label) return;
+  button.addEventListener('click', async () => {
+    let copied = false;
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(key);
+        copied = true;
+      }
+    } catch (_) {}
+    if (!copied) {
+      const area = document.createElement('textarea');
+      area.value = key;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      try { copied = document.execCommand('copy'); } catch (_) { copied = false; }
+      area.remove();
+    }
+    label.textContent = copied ? 'Chave Pix copiada!' : 'Não foi possível copiar';
+    if (!copied) window.prompt('Copie a chave Pix abaixo:', key);
+  });
+})();
+</script>
 </body></html>
