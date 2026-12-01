@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="773" height="1536" viewBox="0 0 773 1536" role="img" aria-labelledby="title desc">
+  <title id="title">Prévia da tela do aplicativo Dinheiro Fácil</title>
+  <desc id="desc">Saldo acumulado de R$ 1.234,56, receitas de R$ 2.345,67, despesas de R$ 1.111,11 e formulário para adicionar lançamento.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#061b38"/><stop offset="1" stop-color="#03132d"/></linearGradient>
+    <linearGradient id="balance" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0879d8"/><stop offset=".55" stop-color="#0752aa"/><stop offset="1" stop-color="#063779"/></linearGradient>
+    <linearGradient id="button" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#65ddf2"/><stop offset="1" stop-color="#20b6ed"/></linearGradient>
+    <linearGradient id="active" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#20b7f0"/><stop offset="1" stop-color="#087fe0"/></linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#061d3a"/><stop offset="1" stop-color="#04172f"/></linearGradient>
+    <radialGradient id="glow" cx="52%" cy="12%" r="85%"><stop offset="0" stop-color="#0b5590" stop-opacity=".22"/><stop offset="1" stop-color="#00112a" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+
+  <rect width="773" height="1536" fill="url(#bg)"/>
+  <rect width="773" height="1536" fill="url(#glow)"/>
+
+  <!-- App header -->
+  <g transform="translate(30 31)">
+    <circle cx="43" cy="43" r="41" fill="#062c58" stroke="#24d4ef" stroke-width="3"/>
+    <circle cx="43" cy="43" r="34" fill="none" stroke="#f5cf35" stroke-width="2.5"/>
+    <path d="M19 31 Q42 9 66 31 M19 54 Q42 75 66 54" fill="none" stroke="#19c9e6" stroke-width="2" opacity=".9"/>
+    <text x="43" y="43" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#ffd84b" text-anchor="middle">R$</text>
+    <text x="43" y="59" font-family="Arial,sans-serif" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">DINHEIRO FÁCIL</text>
+  </g>
+  <text x="145" y="79" font-family="Arial,Roboto,sans-serif" font-size="43" font-weight="700" fill="#fff">Dinheiro <tspan fill="#f7d643">Fácil</tspan></text>
+  <text x="145" y="117" font-family="Arial,Roboto,sans-serif" font-size="20" fill="#c7d8ed">Organize hoje. Conquiste amanhã.</text>
+  <g transform="translate(557 43)">
+    <rect width="183" height="69" rx="23" fill="#092b52" stroke="#24517d" stroke-width="2"/>
+    <path d="M25 31 v-8 a10 10 0 0 1 20 0 v8" fill="none" stroke="#f7d34a" stroke-width="5" stroke-linecap="round"/>
+    <rect x="21" y="30" width="28" height="23" rx="5" fill="#f7d34a"/>
+    <circle cx="35" cy="41" r="3" fill="#163b66"/>
+    <text x="60" y="44" font-family="Arial,Roboto,sans-serif" font-size="21" font-weight="700" fill="#f2f7ff">Bloquear</text>
+  </g>
+
+  <!-- Balance card -->
+  <rect x="29" y="160" width="715" height="332" rx="30" fill="#00102a" opacity=".35" filter="url(#shadow)"/>
+  <rect x="29" y="160" width="715" height="332" rx="30" fill="url(#balance)" stroke="#219de9" stroke-width="2.5"/>
+  <text x="65" y="220" font-family="Arial,Roboto,sans-serif" font-size="22" font-weight="700" letter-spacing="1.4" fill="#a8efff">SALDO ACUMULADO</text>
+  <text x="65" y="307" font-family="Arial,Roboto,sans-serif" font-size="66" font-weight="800" fill="#fff">R$ 1.234,56</text>
+  <path d="M65 346 H709" stroke="#67c6f4" stroke-opacity=".38" stroke-width="2"/>
+  <g transform="translate(65 394)">
+    <path d="M0 0 l7 7 14 -17" fill="none" stroke="#68e5aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="31" y="9" font-family="Arial,Roboto,sans-serif" font-size="23" fill="#dceeff">Receitas</text>
+    <text x="0" y="59" font-family="Arial,Roboto,sans-serif" font-size="38" font-weight="800" fill="#67e795">R$ 2.345,67</text>
+  </g>
+  <g transform="translate(405 394)">
+    <path d="M0 2 l19 -19 M7 -17 h12 v12" fill="none" stroke="#ffb2bd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="31" y="9" font-family="Arial,Roboto,sans-serif" font-size="23" fill="#dceeff">Despesas</text>
+    <text x="0" y="59" font-family="Arial,Roboto,sans-serif" font-size="38" font-weight="800" fill="#ff8f9e">R$ 1.111,11</text>
+  </g>
+
+  <!-- Add transaction panel -->
+  <rect x="29" y="518" width="715" height="976" rx="32" fill="#051d3b" stroke="#254d73" stroke-width="2.5"/>
+  <text x="65" y="594" font-family="Arial,Roboto,sans-serif" font-size="35" font-weight="700" fill="#f4f8ff">Adicionar lançamento</text>
+
+  <!-- Expense / income switch -->
+  <rect x="65" y="632" width="643" height="85" rx="22" fill="#031832" stroke="#284b70" stroke-width="2"/>
+  <rect x="73" y="640" width="314" height="69" rx="18" fill="url(#active)"/>
+  <text x="230" y="685" text-anchor="middle" font-family="Arial,Roboto,sans-serif" font-size="27" font-weight="700" fill="#fff">Despesa</text>
+  <text x="548" y="685" text-anchor="middle" font-family="Arial,Roboto,sans-serif" font-size="27" font-weight="700" fill="#e7f2ff">Receita</text>
+
+  <!-- Description -->
+  <text x="65" y="768" font-family="Arial,Roboto,sans-serif" font-size="24" fill="#dce9f8">Descrição</text>
+  <rect x="65" y="786" width="643" height="91" rx="20" fill="url(#field)" stroke="#315579" stroke-width="2"/>
+  <text x="94" y="843" font-family="Arial,Roboto,sans-serif" font-size="27" fill="#a9bad0">Ex.: supermercado</text>
+
+  <!-- Amount -->
+  <text x="65" y="930" font-family="Arial,Roboto,sans-serif" font-size="24" fill="#dce9f8">Valor (R$)</text>
+  <rect x="65" y="947" width="643" height="91" rx="20" fill="url(#field)" stroke="#315579" stroke-width="2"/>
+  <text x="94" y="1005" font-family="Arial,Roboto,sans-serif" font-size="28" fill="#edf5ff">0,00</text>
+
+  <!-- Category -->
+  <text x="65" y="1090" font-family="Arial,Roboto,sans-serif" font-size="24" fill="#dce9f8">Categoria</text>
+  <rect x="65" y="1108" width="643" height="91" rx="20" fill="url(#field)" stroke="#315579" stroke-width="2"/>
+  <text x="94" y="1166" font-family="Arial,Roboto,sans-serif" font-size="28" fill="#edf5ff">Alimentação</text>
+  <path d="M676 1148 l12 12 12 -12" fill="none" stroke="#dce9f8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Date -->
+  <text x="65" y="1251" font-family="Arial,Roboto,sans-serif" font-size="24" fill="#dce9f8">Data</text>
+  <rect x="65" y="1268" width="643" height="91" rx="20" fill="url(#field)" stroke="#315579" stroke-width="2"/>
+  <text x="94" y="1327" font-family="Arial,Roboto,sans-serif" font-size="28" fill="#edf5ff">01/12/2026</text>
+  <path d="M676 1308 l12 12 12 -12" fill="none" stroke="#dce9f8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Add button -->
+  <rect x="65" y="1383" width="643" height="97" rx="23" fill="url(#button)"/>
+  <path d="M315 1431 h35 M332.5 1413.5 v35" stroke="#06356a" stroke-width="4" stroke-linecap="round"/>
+  <text x="460" y="1444" text-anchor="middle" font-family="Arial,Roboto,sans-serif" font-size="29" font-weight="800" fill="#06356a">Adicionar</text>
+</svg>
