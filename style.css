@@ -23,3 +23,15 @@ button:disabled {
   opacity: .58;
   cursor: not-allowed;
 }
+
+/* Botão do tutorial do iPhone: cinza-claro para diferenciá-lo da instalação. */
+.btn.tutorial-btn {
+  background: #e5e7eb;
+  border-color: #e5e7eb;
+  color: #14233b;
+}
+.btn.tutorial-btn:hover {
+  background: #cbd5e1;
+  border-color: #cbd5e1;
+  color: #0b1730;
+}
